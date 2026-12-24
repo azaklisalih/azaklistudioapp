@@ -9,6 +9,7 @@ import { content, locales } from "./content/site";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import PotentialsRadarPrivacy from "./pages/PotentialsRadarPrivacy";
 import ProductDetail from "./pages/ProductDetail";
+import ScoutRadarLegal from "./pages/ScoutRadarLegal";
 import About from "./pages/About";
 import azakliLogo from "./assets/azaklistudio_logo.jpeg";
 import potentialsRadarLogo from "./assets/app_icon.png";
@@ -317,6 +318,8 @@ export default function App() {
           <Route path="/" element={<HomePage />} />
           <Route path="/privacy" element={<PrivacyPolicy />} />
           <Route path="/privacy/potentials-radar" element={<PotentialsRadarPrivacy />} />
+          <Route path="/privacy/scout-radar" element={<ScoutRadarLegal doc="privacy" />} />
+          <Route path="/terms/scout-radar" element={<ScoutRadarLegal doc="terms" />} />
           <Route path="/about" element={<About />} />
           <Route path="/product/:productId" element={<ProductDetail />} />
         </Routes>

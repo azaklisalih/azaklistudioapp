@@ -185,6 +185,34 @@ export default function ProductDetail() {
                     </div>
                   </>
                 )}
+                {product.name === "Scout Radar" && (
+                  <>
+                    <div className="flex items-center gap-3">
+                      <div className="w-2 h-2 rounded-full" style={{ background: colors.accent1 }} />
+                      <span className="text-sm" style={{ color: colors.mute }}>
+                        {lang === "tr" ? "20.000+ oyuncu, 290+ kulüp, 16 lig" : "20,000+ players, 290+ clubs, 16 leagues"}
+                      </span>
+                    </div>
+                    <div className="flex items-center gap-3">
+                      <div className="w-2 h-2 rounded-full" style={{ background: colors.accent2 }} />
+                      <span className="text-sm" style={{ color: colors.mute }}>
+                        {lang === "tr" ? "Detaylı filtreler ve 1–20 özellik eşikleri" : "Detailed filters and 1–20 attribute thresholds"}
+                      </span>
+                    </div>
+                    <div className="flex items-center gap-3">
+                      <div className="w-2 h-2 rounded-full" style={{ background: colors.accent1 }} />
+                      <span className="text-sm" style={{ color: colors.mute }}>
+                        {lang === "tr" ? "Oyuncu karşılaştırma ve kısa liste" : "Player comparison and shortlist"}
+                      </span>
+                    </div>
+                    <div className="flex items-center gap-3">
+                      <div className="w-2 h-2 rounded-full" style={{ background: colors.accent2 }} />
+                      <span className="text-sm" style={{ color: colors.mute }}>
+                        {lang === "tr" ? "Kadro derinliği ve önerilen ilk 11’ler" : "Squad depth and suggested line-ups"}
+                      </span>
+                    </div>
+                  </>
+                )}
                 {product.name === "MailAssistantApp" && (
                   <>
                     <div className="flex items-center gap-3">
@@ -253,7 +281,18 @@ export default function ProductDetail() {
                 }
               </p>
               <div className="flex flex-col gap-3">
-                {product.name === "Potentials Radar" ? (
+                {product.name === "Scout Radar" ? (
+                  <>
+                    <Link to="/privacy/scout-radar" className="inline-flex items-center gap-2 px-4 py-2 rounded-lg font-medium" style={{ background: colors.accent1, color: "#06120b" }}>
+                      <ExternalLink className="w-4 h-4" />
+                      {lang === "tr" ? "Gizlilik Politikası" : "Privacy Policy"}
+                    </Link>
+                    <Link to="/terms/scout-radar" className="inline-flex items-center gap-2 px-4 py-2 rounded-lg font-medium" style={{ background: colors.accent2, color: "#031319" }}>
+                      <ExternalLink className="w-4 h-4" />
+                      {lang === "tr" ? "Kullanım Koşulları" : "Terms of Use"}
+                    </Link>
+                  </>
+                ) : product.name === "Potentials Radar" ? (
                   <Link 
                     to="/privacy/potentials-radar"
                     className="inline-flex items-center gap-2 px-4 py-2 rounded-lg font-medium"

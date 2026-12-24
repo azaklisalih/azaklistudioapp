@@ -37,6 +37,14 @@ export const content = {
         tags: ["iOS", "Android"],
       },
       {
+        name: "Scout Radar",
+        subtitle: "Futbolcu scout ve karşılaştırma",
+        desc:
+          "20.000’den fazla oyuncuyu filtrele, karşılaştır ve kısa listeni oluştur.",
+        links: {},
+        tags: ["iOS", "Android", "Yakında"],
+      },
+      {
         name: "MailAssistantApp",
         subtitle: "",
         desc:
@@ -111,6 +119,14 @@ export const content = {
           x: "https://x.com/PotentialsRadar",
         },
         tags: ["iOS", "Android"],
+      },
+      {
+        name: "Scout Radar",
+        subtitle: "Football player scouting and comparison",
+        desc:
+          "Filter 20,000+ players, compare them and build your shortlist.",
+        links: {},
+        tags: ["iOS", "Android", "Soon"],
       },
       {
         name: "MailAssistantApp",
