@@ -213,38 +213,6 @@ export default function ProductDetail() {
                     </div>
                   </>
                 )}
-                {product.name === "MailAssistantApp" && (
-                  <>
-                    <div className="flex items-center gap-3">
-                      <div className="w-2 h-2 rounded-full" style={{ background: colors.accent1 }} />
-                      <span className="text-sm" style={{ color: colors.mute }}>
-                        {lang === "tr" ? "Akıllı e-posta temizleme" : "Smart email cleaning"}
-                      </span>
-                    </div>
-                    <div className="flex items-center gap-3">
-                      <div className="w-2 h-2 rounded-full" style={{ background: colors.accent2 }} />
-                      <span className="text-sm" style={{ color: colors.mute }}>
-                        {lang === "tr" ? "Oyunlaştırma özellikleri" : "Gamification features"}
-                      </span>
-                    </div>
-                  </>
-                )}
-                {product.name === "Puhtalk" && (
-                  <>
-                    <div className="flex items-center gap-3">
-                      <div className="w-2 h-2 rounded-full" style={{ background: colors.accent1 }} />
-                      <span className="text-sm" style={{ color: colors.mute }}>
-                        {lang === "tr" ? "Kanal tabanlı sohbet" : "Channel-based chat"}
-                      </span>
-                    </div>
-                    <div className="flex items-center gap-3">
-                      <div className="w-2 h-2 rounded-full" style={{ background: colors.accent2 }} />
-                      <span className="text-sm" style={{ color: colors.mute }}>
-                        {lang === "tr" ? "Sesli sohbet ve ekran paylaşımı" : "Voice chat and screen sharing"}
-                      </span>
-                    </div>
-                  </>
-                )}
               </div>
             </div>
 

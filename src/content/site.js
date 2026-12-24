@@ -44,22 +44,6 @@ export const content = {
         links: {},
         tags: ["iOS", "Android", "Yakında"],
       },
-      {
-        name: "MailAssistantApp",
-        subtitle: "",
-        desc:
-          "Gereksiz e-postaları temizleyen, oyunlaştırma ve planlı temizlik özellikli akıllı posta asistanı.",
-        links: {},
-        tags: ["KMP", "Gmail/Outlook", "Yakında"],
-      },
-      {
-        name: "Puhtalk",
-        subtitle: "",
-        desc:
-          "Kanal + sesli sohbet odaklı, ekran paylaşımı planlı, Flutter tabanlı topluluk uygulaması.",
-        links: {},
-        tags: ["Flutter", "WebRTC", "Yakında"],
-      },
     ],
     aboutTitle: "Neler Yapıyoruz?",
     aboutText:
@@ -127,22 +111,6 @@ export const content = {
           "Filter 20,000+ players, compare them and build your shortlist.",
         links: {},
         tags: ["iOS", "Android", "Soon"],
-      },
-      {
-        name: "MailAssistantApp",
-        subtitle: "",
-        desc:
-          "Smart mail assistant with scheduled cleaning and gamification.",
-        links: {},
-        tags: ["KMP", "Gmail/Outlook", "Soon"],
-      },
-      {
-        name: "Puhtalk",
-        subtitle: "",
-        desc:
-          "Channel + voice chat focused community app, planned screen sharing.",
-        links: {},
-        tags: ["Flutter", "WebRTC", "Soon"],
       },
     ],
     aboutTitle: "What We Do",

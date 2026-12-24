@@ -90,7 +90,7 @@ export default function About() {
                   Ürünlerimiz
                 </h3>
                 <p className="mb-4">
-                  Potentials Radar, MailAssistantApp ve Puhtalk gibi çeşitli mobil uygulamalar geliştiriyoruz. 
+                  Potentials Radar ve Scout Radar gibi çeşitli mobil uygulamalar geliştiriyoruz. 
                   Her ürün, belirli bir problemi çözmek için özel olarak tasarlanmıştır.
                 </p>
               </>
@@ -127,7 +127,7 @@ export default function About() {
                   Our Products
                 </h3>
                 <p className="mb-4">
-                  We develop various mobile applications such as Potentials Radar, MailAssistantApp and Puhtalk. 
+                  We develop various mobile applications such as Potentials Radar and Scout Radar. 
                   Each product is specifically designed to solve a particular problem.
                 </p>
               </>
